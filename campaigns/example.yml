@@ -1,0 +1,14 @@
+name: bump-spark-3.5
+intent: |
+  Upgrade Apache Spark from 3.4.x to 3.5.0 across all data-platform repos.
+  Refresh tests, update build files, and address any breaking API uses.
+
+repos:
+  - org/dp-etl-apps
+  - org/dp-idoes-apps
+  - org/dp-export
+  - org/dp-foreman-lambda
+
+strategy: branch-per-repo
+reviewers: ['@sourav', '@release-team']
+labels: ['campaign:bump-spark-3.5', 'tech-debt']

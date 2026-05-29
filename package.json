@@ -1,0 +1,17 @@
+{
+  "name": "ci-change-orchestrator",
+  "version": "0.1.0",
+  "description": "Drive source-code change campaigns across many repos at once.",
+  "type": "module",
+  "bin": { "cco": "./src/cli.mjs" },
+  "scripts": {
+    "plan": "node src/cli.mjs plan",
+    "execute": "node src/cli.mjs execute",
+    "status": "node src/cli.mjs status"
+  },
+  "dependencies": {
+    "yaml": "^2.5.0"
+  },
+  "author": "Sourav Nand",
+  "license": "MIT"
+}
